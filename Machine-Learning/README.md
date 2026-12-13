@@ -57,7 +57,7 @@ For every completed category, each update will include:
 
 ## ⏳ Commitment
 
-I aim to complete this roadmap within **[X] months**, dedicating **[X] hours per week** to focused study and hands-on practice.
+I aim to complete this roadmap within **[6] months**, dedicating **[4] hours per week** to focused study and hands-on practice.
 
 ---
 
