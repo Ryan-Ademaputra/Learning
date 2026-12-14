@@ -15,16 +15,29 @@ print(string.ascii_uppercase)
 # String.digits = 0-9
 print(string.digits)
 
-# Mengambil 4 number secara acak 
+## Mengambil 4 number secara acak 
 pin = "".join(random.choice(string.digits) for _ in range (4))
 print(pin)
 
-# program mengecek apakah user hanya mengetik angka
+## program mengecek apakah user hanya mengetik angka
 
-## cek apakah user hanya mengetik angka
+# cek apakah user hanya mengetik angka
 password_user = "12345"
 
 if all(char in string.digits for char in password_user):
     print("Input valid, isinya angka semua")
 else:
     print("Input tidak valid")
+
+# String.hexdigits = 0-9 + a-f + A-F
+print(string.hexdigits)
+
+## Program cek string hexadesimal
+s = "A10E"
+
+print(all(c in string.hexdigits for c in s)) # True
+
+s = "zxcv"
+
+print(all(a in string.hexdigits for a in s)) # False
+
