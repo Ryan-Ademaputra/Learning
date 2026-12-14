@@ -42,3 +42,19 @@ print(all(r in string.octdigits for r in z)) # True
 
 y = "989"
 print(all(x in string.octdigits for x in y)) # False
+
+# String.punctuation
+print(string.punctuation) # !"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+
+## Program ek apakah string mengandung tanda baca
+s = "hello!"
+print(any(c in string.punctuation for c in s))
+
+## Program hapus semua tanda baca dari string
+s1 = "@!&*@&!$(@!$hello, world! apa kabar?"
+delete = ''.join(c for c in s1 if c not in string.punctuation)
+print(delete)
+
+## Program hitung tanda baca yang ada dalam string
+s2 = "!@#$aku%^&*(_++_)!@!##@@$))@)_(@#))"
+print(sum(c in string.punctuation for c in s2))
