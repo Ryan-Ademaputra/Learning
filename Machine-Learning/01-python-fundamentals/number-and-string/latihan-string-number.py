@@ -1,4 +1,4 @@
-nama = 'Belajar python '
+nama = ' Belajar python '
 
 print(nama.strip())
 print(nama.upper())
