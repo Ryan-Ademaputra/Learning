@@ -11,9 +11,9 @@ b. Cek apakah password punya:
     6. Tampilkan hasil pakai f-string
 """
 
-print("=" *= 40)
+print("=" * 40)
 user = input("Masukan Password: ")
-print("=" *= 40)
+print("=" * 40)
 skor = 0
 
 # cek angka
@@ -23,22 +23,22 @@ if any(char in string.digits for char in user):
 else:
     print("Salah, Password tidak memiliki digit")
 
-#cek simbol 
+# cek simbol 
 if any(char in string.punctuation for char in user):
     skor += 1
     print("Benar, Password memiliki symbol unik")
 else:
     print("Salah, Password tidak memiliki symbol unik")
 
-#cek huruf ascii
+# cek huruf ascii
 if any(char in string.ascii_letters for char in user):
     skor += 1 
     print("Benar, Password memiliki karakter ascii")
 else:
     print("Salah, Password tidak memiliki karakter ascii")
 
-#cek whitespace
-if any(char in string.whitespace for char in user):
+# cek whitespace
+if not any(char in string.whitespace for char in user):
     skor += 1 
     print("Benar, Password tidak memiliki white space")
 else:
@@ -52,7 +52,7 @@ elif skor == 3:
     print("Lumayan")
 elif skor == 2:
     print("Perbaiki")
-elif skor == 1:
+elif skor <= 1:
     print("Lemah")
 
 
