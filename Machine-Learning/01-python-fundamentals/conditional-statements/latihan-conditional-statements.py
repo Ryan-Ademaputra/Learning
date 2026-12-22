@@ -1,10 +1,14 @@
-# program cek unmur
+# program cek kategori umut
+def kategori_umur(umur: int) -> str:
+    if umur < 13:
+        return "Anak - anak"
+    if umur < 18:
+        return "Remaja"
+    return "Dewasa"
 
-user = int(input('Berapa Umur Kamu? '))
+def main() -> None:
+    umur = int(input("Berapa umur kamu? "))
+    print(f"Kamu {kategori_umur(umur)}")
 
-if user < 13:
-    print("Anak - anak")
-elif user < 18:
-    print("Remaja")
-else:
-    print("Dewasa")
+if __name__ == "__main__":
+    main()

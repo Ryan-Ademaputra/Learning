@@ -1,11 +1,16 @@
 # Program cek nilai
-nilai = int(input("Berapa nilai mu? "))
+def tentukan_grade(nilai: int) -> str:
+    if nilai >= 85:
+        return "A"
+    if nilai >= 75:
+        return "B"
+    if nilai >= 65:
+        return "C"
+    return "D"
 
-if nilai >= 85:
-    print("Nilai A")
-elif nilai >= 75:
-    print("Nilai B")
-elif nilai >= 65:
-    print("Nilai C")
-else:
-    print("Nilai D")
+def main() -> None:
+    nilai = int(input("Berapa Nilai Kamu: "))
+    print(f"Nilai kamu {tentukan_grade(nilai)}")
+
+if __name__ == "__main__":
+    main()
