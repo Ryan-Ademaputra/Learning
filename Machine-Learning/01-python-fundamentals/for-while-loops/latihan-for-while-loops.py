@@ -1,11 +1,17 @@
 # Latihan 1
+def loop(n: int) -> None:
+    for i in range (n):
+        if i % 2 == 1:
+            print(i)
 
-for n in range (20):
-    if n % 2 == 1:
-        print(n)
+def hitung(n: int) -> None:
+    while n < 100:
+        print(f"angka ke- {n}")
+        n += 1
 
-hitung = 0
+def main() -> None:
+    loop(20)
+    hitung(10)
 
-while hitung < 100:
-    print("angka ke-", hitung)
-    hitung += 1
+if __name__ == "__main__":
+    main()
