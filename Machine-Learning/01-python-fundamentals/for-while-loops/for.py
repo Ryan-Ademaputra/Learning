@@ -1,6 +1,16 @@
-for i in range(5):
-    print(1)
+def loop(n: int) -> None:
+    for i in range(n):
+        print(i)
 
-for huruf in 'python':
-    print(huruf)
+def looping(x: str) -> None:
+    for x in 'python':
+        print(x)
+
+def main() -> None:
+    loop(10)
+    looping('python')
+
+
+if __name__ == "__main__":
+    main()
 
