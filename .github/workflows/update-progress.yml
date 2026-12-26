@@ -1,0 +1,38 @@
+name: Auto-Update Learning Progress
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-progress:
+    runs-on: ubuntu-latest
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Recalculate module progress
+        run: python3 scripts/update_progress.py
+
+      - name: Commit updated READMEs if changed
+        run: |
+          if [ -n "$(git status --porcelain README.md Machine-Learning/README.md)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md Machine-Learning/README.md
+            git commit -m "chore: auto-update learning progress [skip ci]"
+            git push
+          else
+            echo "No progress changes to commit."
+          fi

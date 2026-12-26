@@ -6,6 +6,9 @@ Structured self-study roadmap toward becoming a **Machine Learning & AI Engineer
 
 ## Roadmap & Progress
 
+<!-- AUTO-PROGRESS:START -->
+**Progress:** 0/20 completed · 1 in progress · 19 planned
+
 | # | Module | Status |
 |---|---|---|
 | 01 | `01-python-fundamentals` | In Progress |
@@ -28,6 +31,9 @@ Structured self-study roadmap toward becoming a **Machine Learning & AI Engineer
 | 18 | MLOps & Model Deployment | Planned |
 | 19 | End-to-End Machine Learning Projects | Planned |
 | 20 | Career & Interview Preparation | Planned |
+<!-- AUTO-PROGRESS:END -->
+
+> Status updates automatically on every push via GitHub Actions: creating a module folder with `.py`/`.ipynb` files sets it to **In Progress**; adding `Status: Completed` in the module's `README.md` (or a `.done` file) marks it **Completed**.
 
 ## Progress Documentation Format
 
