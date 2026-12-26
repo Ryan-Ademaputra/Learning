@@ -1,74 +1,44 @@
-# Hi, I'm Ryan Ademaputra 👋
+# Machine Learning Roadmap
 
-An **Informatics student** at **Diponegoro University**, Faculty of **Science and Mathematics**, **Class of 2025**.
+Structured self-study roadmap toward becoming a **Machine Learning & AI Engineer** — **Ryan Ademaputra**, Informatics student at Diponegoro University (UNDIP).
 
-I'm currently on a mission to become a **skilled Machine Learning Engineer** through a structured, self-driven roadmap — documenting every step publicly to stay accountable and to share what I learn along the way.
+**Rhythm:** 2 hours per day with focused hands-on practice. Module folders are created as each stage begins so every directory in this repository contains real code rather than empty placeholders.
 
----
+## Roadmap & Progress
 
-## 🎯 My Goal
+| # | Module | Status |
+|---|---|---|
+| 01 | `01-python-fundamentals` | In Progress |
+| 02 | Core Python Data Structures | Planned |
+| 03 | Advanced Python Programming | Planned |
+| 04 | Development Tools & Environment | Planned |
+| 05 | Mathematics for Machine Learning | Planned |
+| 06 | NumPy for Numerical Computing | Planned |
+| 07 | Pandas for Data Manipulation | Planned |
+| 08 | Data Visualization | Planned |
+| 09 | Data Preprocessing & Feature Engineering | Planned |
+| 10 | Machine Learning Fundamentals | Planned |
+| 11 | Scikit-learn for Machine Learning | Planned |
+| 12 | Supervised Learning Algorithms | Planned |
+| 13 | Unsupervised Learning Algorithms | Planned |
+| 14 | Model Evaluation & Optimization | Planned |
+| 15 | Natural Language Processing (NLP) | Planned |
+| 16 | Computer Vision with Python | Planned |
+| 17 | Generative AI & LLMs with Python | Planned |
+| 18 | MLOps & Model Deployment | Planned |
+| 19 | End-to-End Machine Learning Projects | Planned |
+| 20 | Career & Interview Preparation | Planned |
 
-To build a strong portfolio of **end-to-end machine learning projects**, contribute to real-world problems, and grow into a professional ML engineer — one category at a time.
+## Progress Documentation Format
 
----
+Each completed module includes:
 
-## 🗺️ The Roadmap: 21 Categories to Master
+- **Core concepts** practiced with runnable `.py` scripts or notebooks
+- **Mini-projects / exercises** proving practical understanding
+- **Run instructions** inside the module's single `README.md`
 
-This program consists of **21 categories** that I must master, as follows:
+## Links
 
-| # | Category |
-|---|----------|
-| 1 | Python Fundamentals |
-| 2 | Core Python Data Structures |
-| 3 | Advanced Python Programming |
-| 4 | Development Tools & Environment |
-| 5 | Mathematics for Machine Learning |
-| 6 | NumPy for Numerical Computing |
-| 7 | Pandas for Data Manipulation |
-| 8 | Data Visualization |
-| 9 | Data Preprocessing & Feature Engineering |
-| 10 | Machine Learning Fundamentals |
-| 11 | Scikit-learn for Machine Learning |
-| 12 | Supervised Machine Learning Algorithms |
-| 13 | Unsupervised Machine Learning |
-| 14 | Model Evaluation & Optimization |
-| 15 | Deep Learning with Python |
-| 16 | Natural Language Processing (NLP) |
-| 17 | Computer Vision with Python |
-| 18 | Generative AI & LLMs with Python |
-| 19 | MLOps & Model Deployment |
-| 20 | Building Real-World Machine Learning Projects |
-| 21 | Career & Professional Growth |
+- GitHub: [@Ryan-Ademaputra](https://github.com/Ryan-Ademaputra)
 
-Each category comprises its own respective sub-categories. Upon completing each category one by one, I will subsequently publish updates on my learning progress.
-
----
-
-## 📓 How I'll Document Progress
-
-For every completed category, each update will include:
-
-- ✅ **What I learned** — key concepts and takeaways
-- 🧠 **Challenges** — what was hard and how I solved it
-- 📚 **Resources used** — courses, books, docs, videos
-- 🛠️ **Proof of understanding** — a small project, exercise, or notebook
-
----
-
-## ⏳ Commitment
-
-I aim to complete this roadmap within **[6] months**, dedicating **[4] hours per week** to focused study and hands-on practice.
-
----
-
-## 📬 Let's Connect
-
-I welcome feedback, suggestions, and connections from anyone on a similar journey. Let's grow together!
-
-- GitHub: [@username](https://github.com/username)
-- LinkedIn: [Ryan Ademaputra](https://linkedin.com/in/username)
-- Instagram: [ademaputraryan] (https://www.instagram.com/ademaputraryan?jplx=dGxscGczajI2N3J2)
-
----
-
-> *"Consistency beats intensity. One category at a time."*
+> Consistency beats intensity. One module at a time.
