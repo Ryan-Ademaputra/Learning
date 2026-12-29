@@ -28,5 +28,5 @@ New module directories are added only when work on that module actively begins.
 <!-- AUTO-SUMMARY:START -->
 | Track | Status | Modules |
 |---|---|---|
-| `Machine-Learning/` | In Progress (0/20 completed · active: `01-python-fundamentals`) | 0 completed, 1 in progress, 19 planned |
+| `Machine-Learning/` | In Progress (1/20 completed) | 1 completed, 0 in progress, 19 planned |
 <!-- AUTO-SUMMARY:END -->

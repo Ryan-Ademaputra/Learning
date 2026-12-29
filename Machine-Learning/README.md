@@ -7,12 +7,12 @@ Structured self-study roadmap toward becoming a **Machine Learning & AI Engineer
 ## Roadmap & Progress
 
 <!-- AUTO-PROGRESS:START -->
-**Progress:** 0/20 completed · 1 in progress · 19 planned
+**Progress:** 1/20 completed · 0 in progress · 19 planned
 
 | # | Module | Status |
 |---|---|---|
-| 01 | `01-python-fundamentals` | In Progress |
-| 02 | Core Python Data Structures | Planned |
+| 01 | `01-python-fundamentals` | Completed |
+| 02 | `02-core-data-structures` | Planned |
 | 03 | Advanced Python Programming | Planned |
 | 04 | Development Tools & Environment | Planned |
 | 05 | Mathematics for Machine Learning | Planned |

@@ -1,5 +1,7 @@
 # 01 - Python Fundamentals
 
+Status: Completed
+
 Kumpulan materi, latihan, dan mini-proyek Python dasar yang diringkas ke dalam **6 folder** agar rapi dan mudah diikuti. Setiap folder materi mencakup 2 topik berpasangan dengan 2 file `.py` (masing-masing berisi contoh dan latihan).
 
 ## Struktur Folder
