@@ -1,64 +1,41 @@
 # 01 - Python Fundamentals
 
-Kumpulan latihan Python dasar, tersusun dalam 12 subfolder plus satu folder proyek akhir. Setiap folder berisi contoh (`*.py`) dan biasanya satu file latihan; beberapa folder juga punya dua file latihan yang isinya sama. Ini bukan satu aplikasi utuh, melainkan seri latihan dari sintaks dasar sampai proyek kecil.
+Kumpulan materi, latihan, dan mini-proyek Python dasar yang diringkas ke dalam **6 folder** agar rapi dan mudah diikuti. Setiap folder materi mencakup 2 topik berpasangan dengan 2 file `.py` (masing-masing berisi contoh dan latihan).
 
-## 📁 Struktur Project
+## Struktur Folder
 
-| Folder | Isi | File utama |
-|--------|-----|------------|
-| `conditional-statements/` | Percabangan `if` berurutan | `conditional.py` (grade), `latihan-conditional-statements.py` (kategori umur) |
-| `exception-handling/` | `try`/`except`/`else`/`finally` dan `raise` | `error-throw.py`, `exception-handling.py`, `latihan-exception-error.py` |
-| `for-while-loops/` | Loop `for`/`while`, `break`, `continue` | `for.py`, `while.py`, `kontrol-loop.py`, `latihan-for-while-loops.py` |
-| `funcations-parameters/` | Fungsi, parameter default, list | `function-and-parameters.py`, `latihan-function-parameters.py` |
-| `lambda-functions/` | Fungsi `lambda` sebagai `key` sort | `lambda.py`, `latihan-lambda.py` |
-| `modules-packages/` | Modul buatan sendiri dan modul bawaan | `create.py`, `module.py`, plus `__pycache__/` (bytecode otomatis) |
-| `number-and-string/` | Operator angka dan metode string | `number.py`, `string.py`, `latihan-string-number.py` |
-| `operators-expressions/` | Operator aritmatika, perbandingan, logika, assignment, membership | `operator.py`, `latihan-operator.py` |
-| `proyek-akhir/` | Tiga latihan proyek kecil | `kalkulator_nilai.py`, `kopi_tracker.py`, folder `log_cleaner.py/` (`log_cleaner_mini.py`, `raw.log`, `clean.log`) |
-| `python-syntax-identation/` | Sintaks dasar dan indentasi | `python-identation.py`, `latihan-identation.py` |
-| `type-conversation/` | Konversi tipe (`int`, `float`, `str`, `bool`) | `type-conver.py`, `latihan-type-conver.py` |
-| `variables-data-types/` | Variabel dan tipe data dasar | `variable-data.py`, `latihan-variable-data.py` |
+| Folder | Materi | File |
+|--------|--------|------|
+| `01-syntax-variables-data-types/` | Sintaks, indentasi, variabel, angka & string | `syntax_and_variables.py`, `numbers_and_strings.py` |
+| `02-type-conversion-operators/` | Konversi tipe data & operator | `type_conversion.py`, `operators.py` |
+| `03-conditionals-loops/` | Percabangan (`if`/`elif`/`else`) & perulangan (`for`/`while`) | `conditionals.py`, `loops.py` |
+| `04-functions-lambda/` | Fungsi, parameter & fungsi `lambda` | `functions.py`, `lambda_functions.py` |
+| `05-modules-exception-handling/` | Modul bawaan/lokal & penanganan error (`try`/`except`/`raise`) | `modules_packages.py`, `exception_handling.py` |
+| `06-proyek-akhir/` | Tiga mini-proyek rangkuman Modul 1 | `kalkulator_nilai.py`, `kopi_tracker.py`, `log_cleaner/` (`log_cleaner_mini.py`, `raw.log`, `clean.log`) |
 
-Total 29 file `.py` (termasuk `log_cleaner_mini.py`) dan 2 file data (`raw.log`, `clean.log`). `__pycache__/` hanya berisi bytecode hasil kompilasi, bukan kode sumber.
+## Alur Belajar
 
-## 🎯 Alur Belajar yang Disarankan
-
-1. `python-syntax-identation/` → sintaks dan indentasi
-2. `variables-data-types/` → variabel dan tipe data
-3. `type-conversation/` → konversi tipe
-4. `number-and-string/` → angka dan string
-5. `operators-expressions/` → operator
-6. `conditional-statements/` → percabangan
-7. `for-while-loops/` → perulangan
-8. `funcations-parameters/` → fungsi
-9. `lambda-functions/` → lambda
-10. `modules-packages/` → modul
-11. `exception-handling/` → error dan validasi input
-12. `proyek-akhir/` → merangkum semuanya dalam program kecil
+1. `01-syntax-variables-data-types/` → sintaks dasar, variabel, tipe data, angka & string
+2. `02-type-conversion-operators/` → konversi tipe data & operator
+3. `03-conditionals-loops/` → percabangan & perulangan
+4. `04-functions-lambda/` → fungsi & lambda
+5. `05-modules-exception-handling/` → modul & penanganan error
+6. `06-proyek-akhir/` → rangkuman dalam mini-proyek
 
 ## Cara Menjalankan
 
-Masuk ke folder masing-masing, lalu jalankan file yang diinginkan, misalnya:
+Masuk ke folder yang diinginkan lalu jalankan filenya dengan Python 3, misalnya:
 
 ```bash
-cd conditional-statements
-python3 conditional.py
+cd 03-conditionals-loops
+python3 conditionals.py
 ```
 
-Sebagian program memakai `input()` dan menunggu kamu mengetik (`conditional.py`, `exception-handling.py`, `funcations-parameters`, `kalkulator_nilai.py`, `kopi_tracker.py`, `type-conversation`, dll.), jadi berjalan seperti program interaktif. Program yang tidak memakai input bisa langsung dijalankan.
-
-Catatan untuk `proyek-akhir/log_cleaner.py/log_cleaner_mini.py`: path-nya relatif (`raw.log`, `clean.log`), jadi jalankan dari dalam folder itu:
+Khusus untuk `06-proyek-akhir/log_cleaner/log_cleaner_mini.py`, jalankan dari dalam folder `log_cleaner/` karena membaca `raw.log` dan menulis `clean.log` dengan path relatif:
 
 ```bash
-cd proyek-akhir/log_cleaner.py
+cd 06-proyek-akhir/log_cleaner
 python3 log_cleaner_mini.py
 ```
 
-## Catatan
-
-- Nama folder `funcations-parameters` salah ketik dari "functions-parameters"; nama dipertahankan apa adanya.
-- `proyek-akhir/log_cleaner.py` adalah folder, bukan file skrip. Skrip utamanya ada di `log_cleaner_mini.py`; `raw.log` adalah data contoh dan `clean.log` adalah hasilnya (menjalankan skrip akan menulis ulang `clean.log`).
-- `variables-data-types/variable-data.py` dan `latihan-variable-data.py` berisi kode yang identik.
-- `modules-packages/__pycache__/` berisi `module.cpython-314.pyc` dan `create.cpython-314.pyc` yang dibuat otomatis Python; bersifat regenerable dan bisa dihapus.
-- Sebagian file latihan tidak memakai `if __name__ == "__main__"`, jadi kodenya langsung berjalan saat dijalankan atau diimpor.
-- README versi lama di folder ini menyebut "Text Processing Service" dan file `A.1.1. string-constants.py` yang tidak ada; isi README ini menggantikan deskripsi tersebut agar sesuai dengan struktur sebenarnya.
+> Sebagian skrip bersifat interaktif karena memakai `input()`.
