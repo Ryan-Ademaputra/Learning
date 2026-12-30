@@ -76,13 +76,57 @@ def contoh_list_methods() -> None:
     print("Terbesar (max):", max(rata_rata))
     print("List baru terurut naik (sorted):", sorted(rata_rata))
 
-
-# =============================================================================
-# Materi Selanjutnya
-# =============================================================================
-
 # Tuples: (1, 2, 3)
 # Data tetap yang tidak boleh diubah (immutable)
+
+def contoh_tuples() -> None:
+    # Create tuple
+    dimensi = (1920, 1080)
+    satu_elemen = (42, )
+    print("Dimensi", dimensi)
+    print("Satu elemen", satu_elemen, type(satu_elemen))
+
+    # Indexing slicing
+    warna = ("Merah", "Hijau", "Biru",)
+    print("Index 0", warna[0])
+    print("Index 1", warna[1])
+    print("Index 2", warna[2])
+    print("Index -1", warna[-1])
+    print("Slicing [:2]", warna[:2])
+
+    # Unpacking
+    lebar, tinggi = dimensi
+    print("Lebar & Tinggi:", lebar, tinggi)
+
+    # Dua method bawaan tuple
+    print("Jumlah 'merah':", warna.count("Merah"))
+    print("index 'biru':", warna.index("Biru"))
+
+    # Fungsi bawaan & cek keanggotaan
+    print("Panjang tuple:", len(warna))
+    print("Apakah hijau ada ?", "hijau" in warna)
+
+def latihan_tuples() -> None:
+    info_gambar = ("Ryan.jpg", 1920, 1080, "RGB")
+    nilai_uji = (80, 90, 80, 75, 80)
+    print("Info gambar:", info_gambar)
+    print("Info nilai uji", nilai_uji)
+
+    # Soal 1
+    nilai = (100, )
+    print("nilai", nilai, type(nilai))
+
+    # Soal 2
+    nama_file, lebar, tinggi, mode = info_gambar
+    print("Info Gambar:", nama_file, lebar, tinggi, mode)
+
+    # Soal 3
+    total_pixel = lebar * tinggi
+    print(f"{nama_file}, ({mode}), -> {lebar}x{tinggi} = {total_pixel} pixel")
+
+    # Soal 4
+    print("Info nilai '80'", nilai_uji.count(80))
+    print("Info nilai '75'", nilai_uji.index(75))
 
 # Sets: {1, 2, 3}
 # Menyimpan anggota unik dan cek keanggotaan cepat melalui `in`
@@ -100,6 +144,12 @@ def main() -> None:
 
     print("\n=== List Methods ===")
     contoh_list_methods()
+
+    print("\n=== Tuples Methods ===")
+    contoh_tuples()
+
+    print("\n=== Latihan Tuples")
+    latihan_tuples()
 
 
 if __name__ == "__main__":
