@@ -131,6 +131,49 @@ def latihan_tuples() -> None:
 # Sets: {1, 2, 3}
 # Menyimpan anggota unik dan cek keanggotaan cepat melalui `in`
 
+def contoh_sets() -> None:
+    # Create Sets (Duplikat otomatis hilang)
+    set_kosong = set()
+    tag_a = {"python", "ml", "ai", "ml", "data"}
+    tag_b = {"ai", "llm", "nlp", "python"}
+    print("Set kosong:", set_kosong, type(set_kosong))
+    print("Tag A:", tag_a)
+    print("Tag B:", tag_b)
+
+    # Add and delete elemen
+    tag_a.add("deep learning")
+    tag_a.discard("Tidak ada")
+    tag_a.remove("ml")
+    print("Tag A setelah diubah:", tag_a)
+
+    # Cek keanggotaan
+    print("Apakah 'Ai' ada di tag a or b ", "ai" in tag_a, tag_b)
+
+    # Operasi Himpunan
+    print("Irisan (A & B):", tag_a & tag_b)
+    print("Gabungan (A | B):", tag_a | tag_b)
+    print("Selisih (A - B):", tag_a - tag_b)
+    print("Beda Simetris (A ^ B):", tag_a ^ tag_b)
+
+def latihan_sets() -> None:
+    # soal 1
+    kelas_ai = {"Ryan", "Budi", "Citra", "Ryan", "Dina", "Budi"}
+    kelas_ml = {"Citra", "Dina", "Eko", "Fajar"}
+
+    print("Kelas AI:", len(kelas_ai))
+    print("Kelas ML:", len(kelas_ml))
+
+    # Soal 2
+    kelas_ai.add("Gita")
+    kelas_ai.discard("Budi")
+
+    # Soal 3
+    print("Siswa yang mengikuti kedua kelas:", kelas_ai & kelas_ml)
+    print("Siswa yang hanya ikut kelas AI", kelas_ml - kelas_ai)
+    print("Siswa Gabungan tanpa duplikat", kelas_ai | kelas_ml)
+
+    # Soal 4
+    print("Apakah Ryan Ada di kelas ml", "Ryan" in kelas_ml)
 # Dictionaries: {"k": "v"}
 # Menyimpan pasangan key: value (untuk metadata, mapping, label, JSON)
 
@@ -152,6 +195,9 @@ def main() -> None:
 
     print("\n=== Sets Methods ===")
     contoh_sets()
+
+    print("\n=== Latihan Sets")
+    latihan_sets()
 
 
 if __name__ == "__main__":
