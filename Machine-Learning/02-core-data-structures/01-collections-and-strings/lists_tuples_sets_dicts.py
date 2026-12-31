@@ -134,7 +134,6 @@ def latihan_tuples() -> None:
 # Dictionaries: {"k": "v"}
 # Menyimpan pasangan key: value (untuk metadata, mapping, label, JSON)
 
-
 def main() -> None:
     print("=== Contoh List Slicing ===")
     contoh_list_slicing()
@@ -148,8 +147,11 @@ def main() -> None:
     print("\n=== Tuples Methods ===")
     contoh_tuples()
 
-    print("\n=== Latihan Tuples")
+    print("\n=== Latihan Tuples ===")
     latihan_tuples()
+
+    print("\n=== Sets Methods ===")
+    contoh_sets()
 
 
 if __name__ == "__main__":
