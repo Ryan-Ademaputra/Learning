@@ -227,6 +227,53 @@ def latihan_dictioneries() -> None:
     # acces value
     print("Beasiswa:", mahasiswa.get("Beasiswa", "Belum ada"))
 
+
+# Latihan gabungan materi:
+"""
+  1. Tuple (Unpacking):
+      • Pecah config menjadi nama_eks, epoch, dan ukuran_gambar.
+      • Pecah ukuran_gambar menjadi lebar, tinggi.
+  2. List (Manipulasi, Slicing & Statistik):
+      • Tambahkan skor baru 93.4 ke belakang akurasi.
+      • Hapus skor terendah 65.0 dari akurasi.
+      • Buat list terurut dari terbesar ke terkecil, lalu ambil 3 skor tertinggi (top_3)
+      pakai slicing.
+      • Hitung rata-rata akurasi (sum / len), bulatkan 2 desimal dengan round(..., 2).
+  3. Set (Analisis Label ML):
+      • Ubah label_train dan label_test menjadi set (set_train, set_test).
+      • Cari label yang ada di keduanya (label_cocok pakai &).
+      • Cari label asing yang ada di set_test tapi tidak ada di set_train (label_asing
+      pakai -). (Di dunia nyata ML, ini buat mendeteksi kelas baru yang belum pernah
+      dipelajari model!)
+  4. Dictionary (Rangkum Laporan Akhir):
+      • Buat dict laporan berisi key:
+          • "eksperimen" → nama_eks
+          • "epoch" → epoch
+          • "resolusi" → f"{lebar}x{tinggi}"
+          • "top_3" → top_3
+          • "rata_rata" → rata-rata akurasi
+          • "label_cocok" → label_cocok
+          • "label_asing" → label_asing
+      • Tambahkan key "status": isi "Siap Deploy" jika rata-rata >= 85, selain itu
+      "Perlu Tuning".
+      • Gunakan .setdefault("catatan", "Tidak ada catatan").
+      • Loop semua isi laporan pakai .items() dan cetak dengan rapi!
+"""
+
+def mini_project_eksperimen() -> None:
+
+    # Tuple: konfigurasi tetap -> (Nama_eksperimen, jumlah_epoch, (lebar, tinggi))
+    config = ("Eksperimen-01", 20, (224, 224))
+
+    # List: Riwayat skor akurasi model (%)
+    akurasi = [78.5, 84.0, 91.2, 65.0, 88.5]
+
+    # List mentah yang akan diubah menjadi set: Label data latih vs data uji
+    label_train = ["kucing", "anjing", "burung", "kucing", "ikan", "anjing"]
+    label_test = ["kucing", "burung", "kelinci"]
+
+
+
 def main() -> None:
     print("=== Contoh List Slicing ===")
     contoh_list_slicing()
@@ -254,6 +301,10 @@ def main() -> None:
 
     print("\n=== Latihan Dictioneries")
     latihan_dictioneries()
+
+    print("\n=== Project gabungan dari materi list, tuples, sets, dicts")
+    mini_project_eksperimen()
+
 
 if __name__ == "__main__":
     main()
