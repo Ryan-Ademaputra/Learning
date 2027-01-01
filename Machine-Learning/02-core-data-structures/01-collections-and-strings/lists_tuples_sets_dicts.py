@@ -1,6 +1,9 @@
 """Lists, Tuples, Sets & Dictionaries."""
 
 
+from selectors import EpollSelector
+
+
 def contoh_list_slicing() -> None:
     """List [1, 2, 3] — data berurutan yang bisa ditambah/diubah (mutable)."""
     bilangan = [2, 4, 5, 6, 7, 8]
@@ -174,8 +177,55 @@ def latihan_sets() -> None:
 
     # Soal 4
     print("Apakah Ryan Ada di kelas ml", "Ryan" in kelas_ml)
+
+
+
 # Dictionaries: {"k": "v"}
 # Menyimpan pasangan key: value (untuk metadata, mapping, label, JSON)
+
+def contoh_dictioneries() -> None:
+    # Create dictioneries
+    model = {
+        "name": "resnet50",
+        "epochs": 10,
+        "accuracy": 0.89,
+    }
+
+    # Akses nilai (dengan get() supaya tidak KeyError)
+    print("Nama model: ", model["name"])
+    print("Loss:", model.get("loss", "belum dihitung"))
+
+    # tambah key baru dan ubah nilai
+    model["optimazier"] = "adam"
+    model["accuracy"] = 0.92
+
+    # hapus key
+    model.pop("epochs")
+
+    # cek key dan loop semua pasangan key: value
+    print("ada key 'optimizer'", "optimizer" in model )
+    for key, value in model.items():
+        print(f"{key}: {value}")
+
+def latihan_dictioneries() -> None:
+    # create new dictionery
+    mahasiswa = {
+        "nama": "Ryan",
+        "kampus": "Universitas Diponegoro",
+        "semester": 4,
+        "ipk": 3.90
+    }
+
+    # add new key
+    mahasiswa["minat"] = "Artifical Engineer & Machine Learning"
+    mahasiswa["ipk"] = 4.00
+
+    # print items
+    for key, value in mahasiswa.items():
+        print(f"{key}: {value}")
+
+    # acces value
+    print("Beasiswa:", mahasiswa.get("Beasiswa", "Belum ada"))
 
 def main() -> None:
     print("=== Contoh List Slicing ===")
@@ -196,9 +246,14 @@ def main() -> None:
     print("\n=== Sets Methods ===")
     contoh_sets()
 
-    print("\n=== Latihan Sets")
+    print("\n=== Latihan Sets ===")
     latihan_sets()
 
+    print("\n=== Dictioneries Methods ===")
+    contoh_dictioneries()
+
+    print("\n=== Latihan Dictioneries")
+    latihan_dictioneries()
 
 if __name__ == "__main__":
     main()
