@@ -9,8 +9,9 @@ Structured personal learning repository by **Ryan Ademaputra (`@nayr`)** — Inf
 ```text
 Learning/
 └── Machine-Learning/
-    ├── README.md                 # Full roadmap & progress tracker
-    └── 01-python-fundamentals/   # Active module with exercises & mini-projects
+    ├── README.md                 # Full 15-module AI & ML roadmap & progress tracker
+    ├── 01-python-fundamentals/   # Completed module with exercises & mini-projects
+    └── 02-core-data-structures/  # Active module (in progress)
 ```
 
 ## Documentation Standard
@@ -28,5 +29,5 @@ New module directories are added only when work on that module actively begins.
 <!-- AUTO-SUMMARY:START -->
 | Track | Status | Modules |
 |---|---|---|
-| `Machine-Learning/` | In Progress (1/20 completed · active: `02-core-data-structures`) | 1 completed, 1 in progress, 18 planned |
+| `Machine-Learning/` | In Progress (1/15 completed · active: `02-core-data-structures`) | 1 completed, 1 in progress, 13 planned |
 <!-- AUTO-SUMMARY:END -->
