@@ -6,13 +6,15 @@ Structured personal learning repository by **Ryan Ademaputra (`@nayr`)** — Inf
 
 ## Structure
 
+<!-- AUTO-STRUCTURE:START -->
 ```text
 Learning/
 └── Machine-Learning/
     ├── README.md                 # Full 15-module AI & ML roadmap & progress tracker
-    ├── 01-python-fundamentals/   # Completed module with exercises & mini-projects
-    └── 02-core-data-structures/  # Active module (in progress)
+    ├── 01-python-fundamentals/   # Completed
+    └── 02-core-data-structures/  # In Progress
 ```
+<!-- AUTO-STRUCTURE:END -->
 
 ## Documentation Standard
 
