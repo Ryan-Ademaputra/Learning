@@ -47,6 +47,10 @@ def case_whitespace_cleaning() -> None:
     output("Gabungan teks_kotor, judul kotor, raw tapi versi bersih", new_teks.strip())
 
 
+def search_cekPola_replace() -> None:
+    kalimat = "Belajar Python untuk Machine Learning dan Python AI"
+
+
 def main() -> None:
     judul_bagian("1. Materi String, Indexing, Slicing")
     sifat_string_indexing_slicing()
