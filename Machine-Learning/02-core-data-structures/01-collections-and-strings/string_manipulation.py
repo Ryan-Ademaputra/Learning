@@ -55,6 +55,10 @@ def split_Join() -> None:
     pass
 
 
+def string_formatting() -> None:
+    pass
+
+
 def main() -> None:
     judul_bagian("1. Materi String, Indexing, Slicing")
     sifat_string_indexing_slicing()
