@@ -229,6 +229,7 @@ def latihan_dictioneries() -> None:
 
 
 # Latihan gabungan materi:
+
 """
   1. Tuple (Unpacking):
       • Pecah config menjadi nama_eks, epoch, dan ukuran_gambar.
@@ -261,7 +262,6 @@ def latihan_dictioneries() -> None:
 """
 
 def mini_project_eksperimen() -> None:
-
     # Tuple: konfigurasi tetap -> (Nama_eksperimen, jumlah_epoch, (lebar, tinggi))
     config = ("Eksperimen-01", 20, (224, 224))
 
@@ -272,6 +272,56 @@ def mini_project_eksperimen() -> None:
     label_train = ["kucing", "anjing", "burung", "kucing", "ikan", "anjing"]
     label_test = ["kucing", "burung", "kelinci"]
 
+    # Soal 1
+    # pecah config dan ukuran_gambar
+    nama_eks, epoch, ukuran_gambar = config
+    lebar, tinggi = ukuran_gambar
+
+    # soal 2
+    # menambah dan menghapus skor
+    akurasi.append(93.4)
+    akurasi.remove(65.0)
+    # mengurutkan skor
+    akurasi.sort(reverse=True)
+    # copy list
+    new_akurasi = akurasi.copy()
+    # mengambil 3 skor tertinggi
+    top_3 = new_akurasi[0:3]
+    # mengambil rata rata dari jumlah akurasi baru yang dibagi dengan "Berapa biji akurasi" lalu dibulatkan dengan 2
+    rata_rata = round(sum(new_akurasi) / len(new_akurasi), 2)
+
+    # soal 3
+    # change & copy list > set
+    set_train = set(label_train)
+    set_test = set(label_test)
+    # mencari label yang ada di keduanya
+    label_cocok = set_train & set_test
+    # mencari label yang ada di set_test tapi tidak ada di set_train
+    label_asing = set_test -  set_train
+
+    # soal 4
+    # create dicstionary laporan akhir
+    laporan_akhir = {
+        "eksperimen": nama_eks,
+        "epoch": epoch,
+        "resolusi": f"{lebar}x{tinggi}",
+        "top_3": top_3,
+        "rata_rata": rata_rata,
+        "label cocok": label_cocok,
+        "label asing": label_asing,
+
+    }
+    # add key baru
+    if rata_rata >= 85:
+        laporan_akhir["Status"] = "Siap Deploy"
+    else:
+        laporan_akhir["Status"] = "Perlu Tuning"
+
+    # set default
+    laporan_akhir.setdefault("Catatan", "Tidak ada catatan")
+    # looping isi dari dictionary
+    for key, value in laporan_akhir.items():
+        print(f"{key}: {value}")
 
 
 def main() -> None:
