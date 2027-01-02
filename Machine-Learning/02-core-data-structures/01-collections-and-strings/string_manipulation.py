@@ -27,9 +27,32 @@ def sifat_string_indexing_slicing() -> None:
     output("Menghitung Teks", len(teks))
 
 
+def case_whitespace_cleaning() -> None:
+    raw = "     Hello Ai and ML Enginner!    \n"
+
+    output("Hapus spasi, tab, strip kiri & kanan", raw.strip())
+    output("Hapus sisi kiri", raw.lstrip())
+    output("Hapus sisi kanan", raw.rstrip())
+
+    judul_kotor = "###Judul###"
+    output("Hapus tanda #", judul_kotor.strip("#"))
+
+    teks_kotor = "PyThOn tiga"
+    output("Lower", teks_kotor.lower())
+    output("Upper", teks_kotor.upper())
+    output("Kapital tiap awal kalimat saja", teks_kotor.title())
+    output("Kapital awal kalimat", teks_kotor.capitalize())
+
+    new_teks = f"{teks_kotor.lower()} {judul_kotor.strip('#')} {raw.strip()}"
+    output("Gabungan teks_kotor, judul kotor, raw tapi versi bersih", new_teks.strip())
+
+
 def main() -> None:
     judul_bagian("1. Materi String, Indexing, Slicing")
     sifat_string_indexing_slicing()
+
+    judul_bagian("2. Materi Case Whitespace Cleaning")
+    case_whitespace_cleaning()
 
 
 if __name__ == "__main__":
