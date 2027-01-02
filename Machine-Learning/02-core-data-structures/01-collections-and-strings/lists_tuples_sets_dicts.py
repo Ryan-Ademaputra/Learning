@@ -309,7 +309,6 @@ def mini_project_eksperimen() -> None:
         "rata_rata": rata_rata,
         "label cocok": label_cocok,
         "label asing": label_asing,
-
     }
     # add key baru
     if rata_rata >= 85:
