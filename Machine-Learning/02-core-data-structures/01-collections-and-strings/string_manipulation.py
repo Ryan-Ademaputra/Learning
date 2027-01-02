@@ -51,6 +51,10 @@ def search_cekPola_replace() -> None:
     kalimat = "Belajar Python untuk Machine Learning dan Python AI"
 
 
+def split_Join() -> None:
+    pass
+
+
 def main() -> None:
     judul_bagian("1. Materi String, Indexing, Slicing")
     sifat_string_indexing_slicing()
